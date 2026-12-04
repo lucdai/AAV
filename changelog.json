@@ -1,8 +1,22 @@
 {
-  "generated_at": "2026-12-03T23:38:36.834590",
-  "total_commits": 543,
+  "generated_at": "2026-12-04T12:52:27.108198",
+  "total_commits": 544,
   "repository": "lucdai/AAV",
   "entries": [
+    {
+      "date": "2026-12-03",
+      "commit_count": 1,
+      "categories": {
+        "Other": [
+          {
+            "sha": "ae0ba36",
+            "message": "chore: update changelog from commits",
+            "author": "GitHub Action",
+            "url": "https://github.com/lucdai/AAV/commit/ae0ba36a4351d92689467272129bd99d54337cfc"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-02",
       "commit_count": 1,
